@@ -13,3 +13,4 @@ Check file modifications with `git status` and see changes with `git diff`
 Commit changes to Github with `git add filename` and `git commit -m "my_message"`
 
 Push up to the cloud with `git push`
+Get updates from cloud with `git pull`
